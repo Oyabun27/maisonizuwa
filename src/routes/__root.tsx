@@ -96,7 +96,7 @@ function RootComponent() {
         <WishlistProvider>
           <CartProvider>
             <Header />
-            <main>
+            <main className="px-[10px]">
               <Outlet />
             </main>
             <Footer />

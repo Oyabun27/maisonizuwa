@@ -27,7 +27,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section ref={ref} className="relative h-[92vh] min-h-[600px] overflow-hidden">
+    <section ref={ref} className="relative h-[92vh] min-h-[600px] overflow-hidden mx-2">
       <div className="absolute inset-0">
         <img
           src={heroImg}
@@ -39,20 +39,20 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 h-full flex flex-col justify-end pb-20 md:pb-28">
         <p className="hero-eyebrow text-cream/90 uppercase tracking-[0.3em] text-xs md:text-sm font-medium">
-          Maison Izuwa — L'Afrique authentique
+          MAISON IZUWA
         </p>
-        <h1 className="hero-title font-display text-cream text-5xl md:text-7xl lg:text-8xl font-semibold mt-4 max-w-4xl text-balance leading-[1.05]">
-          La chaleur d'un continent, dans chaque produit.
+        <h1 className="hero-title font-display text-cream text-4xl md:text-6xl lg:text-7xl font-semibold mt-4 max-w-4xl text-balance leading-[1.05]">
+          Maison IZUWA révèle des super aliments exotiques d'exception
         </h1>
-        <p className="hero-sub mt-5 max-w-xl text-cream/85 text-lg">
-          Des trésors naturels d'Afrique, sélectionnés à la source. Karité brut, baobab, hibiscus, savon noir et coffrets d'exception.
+        <p className="hero-sub mt-5 max-w-xl text-cream/85 text-base md:text-lg">
+          issus de traditions ancestrales, sélectionnés avec exigence et respect pour vos boissons et préparations.
         </p>
         <div className="hero-cta mt-8 flex flex-wrap gap-4">
           <a
-            href="#produits"
+            href="/boutique"
             className="group relative inline-flex items-center gap-3 bg-cream text-earth px-8 py-4 rounded-full font-medium hover:bg-gold transition-all duration-300 shadow-warm"
           >
-            Découvrir les produits
+            Découvrez nos produits
             <span className="transition-transform group-hover:translate-x-1">→</span>
           </a>
           <a

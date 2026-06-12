@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SanteRouteImport } from './routes/sante'
+import { Route as RoutineFeminineRouteImport } from './routes/routine-feminine'
+import { Route as RecetteEtAstuceRouteImport } from './routes/recette-et-astuce'
 import { Route as ProduitsRouteImport } from './routes/produits'
 import { Route as HistoireRouteImport } from './routes/histoire'
+import { Route as FaqsRouteImport } from './routes/faqs'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as CompteRouteImport } from './routes/compte'
 import { Route as CoffretsRouteImport } from './routes/coffrets'
+import { Route as CguRouteImport } from './routes/cgu'
 import { Route as BoutiqueRouteImport } from './routes/boutique'
+import { Route as BestsellersRouteImport } from './routes/bestsellers'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as AccessoiresRouteImport } from './routes/accessoires'
 import { Route as IndexRouteImport } from './routes/index'
@@ -23,6 +29,16 @@ import { Route as IndexRouteImport } from './routes/index'
 const SanteRoute = SanteRouteImport.update({
   id: '/sante',
   path: '/sante',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoutineFeminineRoute = RoutineFeminineRouteImport.update({
+  id: '/routine-feminine',
+  path: '/routine-feminine',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecetteEtAstuceRoute = RecetteEtAstuceRouteImport.update({
+  id: '/recette-et-astuce',
+  path: '/recette-et-astuce',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProduitsRoute = ProduitsRouteImport.update({
@@ -35,9 +51,19 @@ const HistoireRoute = HistoireRouteImport.update({
   path: '/histoire',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FaqsRoute = FaqsRouteImport.update({
+  id: '/faqs',
+  path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConfidentialiteRoute = ConfidentialiteRouteImport.update({
+  id: '/confidentialite',
+  path: '/confidentialite',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CompteRoute = CompteRouteImport.update({
@@ -50,9 +76,19 @@ const CoffretsRoute = CoffretsRouteImport.update({
   path: '/coffrets',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CguRoute = CguRouteImport.update({
+  id: '/cgu',
+  path: '/cgu',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BoutiqueRoute = BoutiqueRouteImport.update({
   id: '/boutique',
   path: '/boutique',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BestsellersRoute = BestsellersRouteImport.update({
+  id: '/bestsellers',
+  path: '/bestsellers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthRoute = AuthRouteImport.update({
@@ -75,24 +111,36 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/accessoires': typeof AccessoiresRoute
   '/auth': typeof AuthRoute
+  '/bestsellers': typeof BestsellersRoute
   '/boutique': typeof BoutiqueRoute
+  '/cgu': typeof CguRoute
   '/coffrets': typeof CoffretsRoute
   '/compte': typeof CompteRoute
+  '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
   '/histoire': typeof HistoireRoute
   '/produits': typeof ProduitsRoute
+  '/recette-et-astuce': typeof RecetteEtAstuceRoute
+  '/routine-feminine': typeof RoutineFeminineRoute
   '/sante': typeof SanteRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/accessoires': typeof AccessoiresRoute
   '/auth': typeof AuthRoute
+  '/bestsellers': typeof BestsellersRoute
   '/boutique': typeof BoutiqueRoute
+  '/cgu': typeof CguRoute
   '/coffrets': typeof CoffretsRoute
   '/compte': typeof CompteRoute
+  '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
   '/histoire': typeof HistoireRoute
   '/produits': typeof ProduitsRoute
+  '/recette-et-astuce': typeof RecetteEtAstuceRoute
+  '/routine-feminine': typeof RoutineFeminineRoute
   '/sante': typeof SanteRoute
 }
 export interface FileRoutesById {
@@ -100,12 +148,18 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/accessoires': typeof AccessoiresRoute
   '/auth': typeof AuthRoute
+  '/bestsellers': typeof BestsellersRoute
   '/boutique': typeof BoutiqueRoute
+  '/cgu': typeof CguRoute
   '/coffrets': typeof CoffretsRoute
   '/compte': typeof CompteRoute
+  '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/faqs': typeof FaqsRoute
   '/histoire': typeof HistoireRoute
   '/produits': typeof ProduitsRoute
+  '/recette-et-astuce': typeof RecetteEtAstuceRoute
+  '/routine-feminine': typeof RoutineFeminineRoute
   '/sante': typeof SanteRoute
 }
 export interface FileRouteTypes {
@@ -114,36 +168,54 @@ export interface FileRouteTypes {
     | '/'
     | '/accessoires'
     | '/auth'
+    | '/bestsellers'
     | '/boutique'
+    | '/cgu'
     | '/coffrets'
     | '/compte'
+    | '/confidentialite'
     | '/contact'
+    | '/faqs'
     | '/histoire'
     | '/produits'
+    | '/recette-et-astuce'
+    | '/routine-feminine'
     | '/sante'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/accessoires'
     | '/auth'
+    | '/bestsellers'
     | '/boutique'
+    | '/cgu'
     | '/coffrets'
     | '/compte'
+    | '/confidentialite'
     | '/contact'
+    | '/faqs'
     | '/histoire'
     | '/produits'
+    | '/recette-et-astuce'
+    | '/routine-feminine'
     | '/sante'
   id:
     | '__root__'
     | '/'
     | '/accessoires'
     | '/auth'
+    | '/bestsellers'
     | '/boutique'
+    | '/cgu'
     | '/coffrets'
     | '/compte'
+    | '/confidentialite'
     | '/contact'
+    | '/faqs'
     | '/histoire'
     | '/produits'
+    | '/recette-et-astuce'
+    | '/routine-feminine'
     | '/sante'
   fileRoutesById: FileRoutesById
 }
@@ -151,12 +223,18 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AccessoiresRoute: typeof AccessoiresRoute
   AuthRoute: typeof AuthRoute
+  BestsellersRoute: typeof BestsellersRoute
   BoutiqueRoute: typeof BoutiqueRoute
+  CguRoute: typeof CguRoute
   CoffretsRoute: typeof CoffretsRoute
   CompteRoute: typeof CompteRoute
+  ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
+  FaqsRoute: typeof FaqsRoute
   HistoireRoute: typeof HistoireRoute
   ProduitsRoute: typeof ProduitsRoute
+  RecetteEtAstuceRoute: typeof RecetteEtAstuceRoute
+  RoutineFeminineRoute: typeof RoutineFeminineRoute
   SanteRoute: typeof SanteRoute
 }
 
@@ -167,6 +245,20 @@ declare module '@tanstack/react-router' {
       path: '/sante'
       fullPath: '/sante'
       preLoaderRoute: typeof SanteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/routine-feminine': {
+      id: '/routine-feminine'
+      path: '/routine-feminine'
+      fullPath: '/routine-feminine'
+      preLoaderRoute: typeof RoutineFeminineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recette-et-astuce': {
+      id: '/recette-et-astuce'
+      path: '/recette-et-astuce'
+      fullPath: '/recette-et-astuce'
+      preLoaderRoute: typeof RecetteEtAstuceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/produits': {
@@ -183,11 +275,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HistoireRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/faqs': {
+      id: '/faqs'
+      path: '/faqs'
+      fullPath: '/faqs'
+      preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/confidentialite': {
+      id: '/confidentialite'
+      path: '/confidentialite'
+      fullPath: '/confidentialite'
+      preLoaderRoute: typeof ConfidentialiteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/compte': {
@@ -204,11 +310,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CoffretsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cgu': {
+      id: '/cgu'
+      path: '/cgu'
+      fullPath: '/cgu'
+      preLoaderRoute: typeof CguRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/boutique': {
       id: '/boutique'
       path: '/boutique'
       fullPath: '/boutique'
       preLoaderRoute: typeof BoutiqueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bestsellers': {
+      id: '/bestsellers'
+      path: '/bestsellers'
+      fullPath: '/bestsellers'
+      preLoaderRoute: typeof BestsellersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/auth': {
@@ -239,12 +359,18 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AccessoiresRoute: AccessoiresRoute,
   AuthRoute: AuthRoute,
+  BestsellersRoute: BestsellersRoute,
   BoutiqueRoute: BoutiqueRoute,
+  CguRoute: CguRoute,
   CoffretsRoute: CoffretsRoute,
   CompteRoute: CompteRoute,
+  ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
+  FaqsRoute: FaqsRoute,
   HistoireRoute: HistoireRoute,
   ProduitsRoute: ProduitsRoute,
+  RecetteEtAstuceRoute: RecetteEtAstuceRoute,
+  RoutineFeminineRoute: RoutineFeminineRoute,
   SanteRoute: SanteRoute,
 }
 export const routeTree = rootRouteImport

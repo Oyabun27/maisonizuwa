@@ -1,9 +1,12 @@
-import shea from "@/assets/p-shea.jpg";
-import baobab from "@/assets/p-baobab.jpg";
-import savon from "@/assets/p-savon.jpg";
-import bissap from "@/assets/p-bissap.jpg";
-import oil from "@/assets/p-oil.jpg";
-import wax from "@/assets/p-wax.jpg";
+import baobabPure from "@/assets/WhatsApp Image 2026-06-11 at 19.53.49.jpeg";
+import baobabHibiscus from "@/assets/WhatsApp Image 2026-06-11 at 19.53.49 (2).jpeg";
+import baobabVanille from "@/assets/WhatsApp Image 2026-06-11 at 19.53.50.jpeg";
+import baobabMoringa from "@/assets/WhatsApp Image 2026-06-11 at 19.53.49 (1).jpeg";
+import pBissap from "@/assets/p-bissap.jpg";
+import pOil from "@/assets/p-oil.jpg";
+import pSavon from "@/assets/p-savon.jpg";
+import pShea from "@/assets/p-shea.jpg";
+import pWax from "@/assets/p-wax.jpg";
 
 export type Product = {
   id: string;
@@ -17,60 +20,88 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: "shea",
-    name: "Beurre de Karité Brut",
+    id: "baobab-pur",
+    name: "Poudre de Baobab Pure",
+    price: 16,
+    image: baobabPure,
+    category: "Superaliments",
+    description:
+      "Pulpe de baobab 100% pure, naturellement riche en vitamine C et en fibres. Idéale en smoothies, jus et recettes bien-être pour soutenir l'immunité et la digestion.",
+  },
+  {
+    id: "baobab-hibiscus",
+    name: "Poudre de Baobab & Hibiscus",
     price: 18,
-    image: shea,
-    category: "Santé & Beauté",
-    description:
-      "Beurre de karité 100% pur, non raffiné, récolté à la main au Burkina Faso. Nourrit, répare et protège la peau et les cheveux.",
-  },
-  {
-    id: "baobab",
-    name: "Poudre de Baobab Bio",
-    price: 22,
-    image: baobab,
-    category: "Santé & Beauté",
+    image: baobabHibiscus,
+    category: "Superaliments",
     isNew: true,
     description:
-      "Superfruit africain riche en vitamine C, fibres et antioxydants. Idéal en smoothies, yaourts ou cures détox.",
+      "Mélange fruité de baobab et d'hibiscus, plein d'antioxydants. Parfait en infusion, smoothies ou recettes vitaminées.",
   },
   {
-    id: "savon",
-    name: "Savon Noir Africain",
+    id: "baobab-vanille",
+    name: "Poudre de Baobab Vanille",
+    price: 20,
+    image: baobabVanille,
+    category: "Superaliments",
+    description:
+      "Poudre de baobab subtilement parfumée à la vanille. Source naturelle de fibres et de minéraux, elle se marie aux boissons, yaourts et porridge.",
+  },
+  {
+    id: "baobab-moringa",
+    name: "Poudre de Baobab & Moringa",
+    price: 20,
+    image: baobabMoringa,
+    category: "Superaliments",
+    description:
+      "Association puissante de baobab et moringa pour un boost quotidien. Riche en nutriments et antioxydants, parfaite pour une routine santé équilibrée.",
+  },
+  {
+    id: "bissap-infusion",
+    name: "Fleurs de Bissap",
     price: 14,
-    image: savon,
-    category: "Santé & Beauté",
+    image: pBissap,
+    category: "Superaliments",
+    isNew: true,
     description:
-      "Savon noir traditionnel à base de beurre de karité et cendres de plantain. Purifie en profondeur et apaise les peaux sensibles.",
+      "Fleurs de bissap séchées pour infusions délicieuses et antioxydantes. Riche en vitamine C, reconnue pour ses bienfaits digestifs et tonifiants.",
   },
   {
-    id: "bissap",
-    name: "Bissap Hibiscus Premium",
+    id: "huile-naturelle",
+    name: "Huile Corporelle Naturelle",
+    price: 24,
+    image: pOil,
+    category: "Routine féminine",
+    description:
+      "Huile corporelle à base d'ingrédients naturels africains. Nourrit, hydrate et sublime la peau avec un parfum délicat et apaisant.",
+  },
+  {
+    id: "savon-artisanal",
+    name: "Savon Artisanal",
     price: 12,
-    image: bissap,
-    category: "Épicerie",
+    image: pSavon,
+    category: "Routine féminine",
     isNew: true,
     description:
-      "Fleurs d'hibiscus séchées, sélection premium. Pour des infusions vitaminées, boissons fraîches ou desserts colorés.",
+      "Savon artisanal confectionné avec soin à base d'huiles naturelles et de plantes africaines. Doux pour tous les types de peau.",
   },
   {
-    id: "oil",
-    name: "Huile de Baobab Pure",
-    price: 28,
-    image: oil,
-    category: "Santé & Beauté",
+    id: "beurre-shea",
+    name: "Beurre de Karité Pur",
+    price: 18,
+    image: pShea,
+    category: "Routine féminine",
     description:
-      "Huile précieuse pressée à froid. Riche en oméga 3, 6 et 9, elle régénère, nourrit et redonne souplesse à la peau.",
+      "Beurre de karité naturel et non raffiné. Hydrate et nourrit la peau en profondeur. Idéal pour les lèvres, le visage et le corps.",
   },
   {
-    id: "wax",
-    name: "Pochette Wax Tissée",
-    price: 35,
-    image: wax,
+    id: "cire-cheveux",
+    name: "Cire Coiffante Naturelle",
+    price: 16,
+    image: pWax,
     category: "Accessoires",
-    isNew: true,
     description:
-      "Pochette artisanale en tissu wax authentique, doublée et finition main. Pièce unique aux motifs vibrants.",
+      "Cire coiffante à base de produits naturels pour un tenue forte et souple. Parfait pour tous les types de cheveux.",
   },
 ];
+
